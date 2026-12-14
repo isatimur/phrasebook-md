@@ -13,6 +13,7 @@ export default {
   css: `
 .theme-fieldnotes{--paper:${PAGE};--ink:${INK};--accent:${GREEN};--muted:#6b6657;--rule:#cfd8c9;--tint:#e9e2c8;--display:"Zilla Slab","Noto Serif",Georgia,serif;--body:"Karla","Noto Sans",system-ui,sans-serif;--tx:"Zilla Slab";
   background-image:repeating-linear-gradient(0deg,transparent 0 6.2mm,rgba(70,120,160,.22) 6.2mm 6.4mm)}
+.theme-fieldnotes .pg-head,.theme-fieldnotes .pg-foot,.theme-fieldnotes .toc li,.theme-fieldnotes .ph,.theme-fieldnotes .sh-head,.theme-fieldnotes .sh-set-name,.theme-fieldnotes .sh-foot,.theme-fieldnotes .fc-top,.theme-fieldnotes .fc-body,.theme-fieldnotes .fc-side,.theme-fieldnotes .bk-title,.theme-fieldnotes .bk-note,.theme-fieldnotes .bk-foot,.theme-fieldnotes .bk-made{background-color:var(--paper)}
 .theme-fieldnotes .pg-title{font-weight:700}
 .theme-fieldnotes .pg-head .ico{border-radius:.3em;border-style:dashed}
 .theme-fieldnotes .ph{border-bottom-style:dashed}
