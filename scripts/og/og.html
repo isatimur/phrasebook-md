@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Phrasebook social preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background-color: #f5ead3; background-image: radial-gradient(circle at 15% 10%, rgba(255,255,255,.6), transparent 55%), radial-gradient(circle at 95% 95%, rgba(150,110,50,.15), transparent 60%); color: #13213f; font-family: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; position: relative; }
+  .band { position: absolute; left: 0; right: 0; top: 0; height: 18px; background: repeating-linear-gradient(135deg, #b8321f 0 26px, #fff 26px 52px, #2c4f94 52px 78px, #fff 78px 104px); }
+  .copy { position: absolute; left: 80px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 800 84px/1 "Fraunces", "Iowan Old Style", Georgia, serif; letter-spacing: -.02em; padding-bottom: 14px; position: relative; display: inline-block; align-self: flex-start; }
+  .name::after { content: ""; position: absolute; left: 3%; right: 22%; bottom: 0; height: 12px; border-top: 4px solid #b8321f; border-bottom: 2px solid #b8321f; border-radius: 50% / 100%; transform: rotate(-1.5deg); }
+  p { font: 600 34px/1.25 "Fraunces", Georgia, serif; max-width: 560px; }
+  .tags { font: 500 20px/1 ui-monospace, "SF Mono", Menlo, monospace; display: flex; gap: 14px; margin-top: 8px; }
+  .tags span { background: #14284f; color: #fff; padding: 10px 14px; border-radius: 6px; }
+  img { position: absolute; box-shadow: 0 2px 4px rgba(0,0,0,.18), 0 26px 50px rgba(40,25,5,.32); }
+  .cover { width: 310px; right: 340px; top: 60px; transform: rotate(-4deg); border-radius: 4px; }
+  .c1 { width: 330px; right: 40px; top: 90px; transform: rotate(6deg); border-radius: 10px; }
+  .c2 { width: 330px; right: 60px; top: 300px; transform: rotate(-3deg); border-radius: 10px; }
+</style>
+</head>
+<body>
+  <div class="band"></div>
+  <div class="copy">
+    <div class="name">phrasebook</div>
+    <p>Give your agent a trip and the phrases you need, get a pocket phrasebook.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="cover" src="../../site/shots/lisbon-weekend-cover.jpg" alt="">
+  <img class="c1" src="../../site/shots/tokyo-first-trip-card-back.jpg" alt="">
+  <img class="c2" src="../../site/shots/lisbon-weekend-card-back.jpg" alt="">
+</body>
+</html>

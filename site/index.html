@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phrasebook · Give your agent a trip and the phrases you need, get a pocket phrasebook.</title>
+<meta name="description" content="Give your agent a trip and the phrases you need, get a pocket phrasebook. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/phrasebook-md/">
+<meta name="theme-color" content="#f5ead3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Phrasebook">
+<meta property="og:description" content="Give your agent a trip and the phrases you need, get a pocket phrasebook.">
+<meta property="og:url" content="https://isatimur.github.io/phrasebook-md/">
+<meta property="og:image" content="https://isatimur.github.io/phrasebook-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Phrasebook: a pocket phrasebook cover and three flash cards.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<main id="main">
+  <section class="hero">
+    <div class="mailband" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <a class="brand" href="./" aria-label="phrasebook-md home">
+          <svg class="brand-stamp" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="14" width="88" height="72" rx="5" fill="none" stroke="currentColor" stroke-width="4"/><rect x="13" y="21" width="74" height="58" rx="2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/><g transform="translate(50 50) rotate(-12) scale(2.6) translate(-12 -12)"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" transform="rotate(45 12 12)" fill="currentColor"/></g></svg>
+          <span class="brand-name">phrasebook</span>
+        </a>
+        <h1>The tiny language kit for agents on the move.</h1>
+        <p class="lede">Give your agent a trip and the phrases you need, get a pocket phrasebook.</p>
+        <p class="facts-line">Open-source agent skill + zero-dependency CLI</p>
+        <div class="cmd" role="group" aria-label="Install command"><span class="cmd-dollar" aria-hidden="true">$</span><code>npx github:isatimur/phrasebook-md render trip.json</code></div>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/phrasebook-md">Read the source</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <a class="art-cover" href="examples/lisbon-weekend-pages.html"><img src="shots/lisbon-weekend-cover.jpg" width="794" height="1120" alt="The Lisbon weekend phrasebook cover in the airmail theme: navy title on cream paper, a red stamp and air-mail stripes"></a>
+        <a class="art-card art-card-1" href="examples/lisbon-weekend-cards.html"><img src="shots/lisbon-weekend-card-back.jpg" width="794" height="564" alt="A flash card in the airmail theme with a Portuguese greeting"></a>
+        <a class="art-card art-card-2" href="examples/tokyo-first-trip-cards.html"><img src="shots/tokyo-first-trip-card-back.jpg" width="794" height="564" alt="A flash card in the azulejo theme with a Japanese greeting"></a>
+        <a class="art-card art-card-3" href="examples/cairo-market-days-cards.html"><img src="shots/cairo-market-days-card-back.jpg" width="794" height="564" alt="A flash card in the field notes theme with an Arabic greeting, set right to left"></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li><span class="step-n" aria-hidden="true">1</span><h3>Tell your agent the trip</h3><p>Name the languages and the phrase sets: greetings, food, directions, emergencies, shopping or your own. Give the phrases, and the pronunciation if you have it. The engine never translates.</p></li>
+        <li><span class="step-n" aria-hidden="true">2</span><h3>The agent writes and checks a file</h3><p>It writes one small JSON file and validates it. Every error says how to fix it.</p></li>
+        <li><span class="step-n" aria-hidden="true">3</span><h3>Print, cut and fold</h3><p>You get a pocket booklet imposed on A4 or Letter, a one-page cheat sheet and a set of flash cards.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="formats" aria-labelledby="formats-title">
+    <div class="wrap">
+      <h2 id="formats-title">Three things to print</h2>
+      <p class="section-lede">Every image on this page is real output from the engine. Open one to see the page itself.</p>
+      <div class="formats">
+        <figure>
+          <a href="examples/athens-in-spring-booklet.html"><img src="shots/booklet.jpg" width="1588" height="2296" loading="lazy" alt="One sheet side of the booklet: four A6 pages laid out for duplex printing, with the back cover and a blank page above the contents of the first set"></a>
+          <figcaption><b>Pocket booklet.</b> A6 pages, imposed on A4 or Letter. Print both sides, cut across the middle, nest and fold.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/athens-in-spring-sheet.html"><img src="shots/sheet.jpg" width="1588" height="2242" loading="lazy" alt="A one-page cheat sheet: every phrase in two columns, grouped by set"></a>
+          <figcaption><b>Cheat sheet.</b> Every phrase on one page, for the fridge or the hotel desk.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/bangkok-street-food-cards.html"><img src="shots/bangkok-street-food-card-back.jpg" width="794" height="564" loading="lazy" alt="A flash card in the sticker theme with a Thai phrase and its pronunciation"></a>
+          <a class="second" href="examples/bangkok-street-food-cards.html"><img src="shots/bangkok-street-food-card-front.jpg" width="794" height="562" loading="lazy" alt="The front of the same flash card: the English phrase"></a>
+          <figcaption><b>Flash cards.</b> English on the front, the phrase and its sound on the back. Eight to a sheet.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each theme has its own type and its own cover. Latin, Cyrillic, Greek, Arabic, Hebrew, CJK, Thai and Devanagari all print with Noto fonts.</p>
+      <div class="themes">
+        <figure><a href="examples/lisbon-weekend-pages.html"><img src="shots/lisbon-weekend-cover.jpg" width="794" height="1120" loading="lazy" alt="Airmail theme cover: cream paper, navy serif title, red stamp and air-mail stripes"></a><figcaption><b>airmail</b> Cream, navy and a red stamp.</figcaption></figure>
+        <figure><a href="examples/athens-in-spring-pages.html"><img src="shots/athens-in-spring-cover.jpg" width="794" height="1120" loading="lazy" alt="Departures theme cover: charcoal paper with amber monospaced type like an airport board"></a><figcaption><b>departures</b> Charcoal and amber, like an airport board.</figcaption></figure>
+        <figure><a href="examples/cairo-market-days-pages.html"><img src="shots/cairo-market-days-cover.jpg" width="794" height="1120" loading="lazy" alt="Field notes theme cover: a kraft cover with a cream label and a handwritten subtitle"></a><figcaption><b>fieldnotes</b> Kraft cover, ruled pages, handwriting.</figcaption></figure>
+        <figure><a href="examples/tokyo-first-trip-pages.html"><img src="shots/tokyo-first-trip-cover.jpg" width="794" height="1120" loading="lazy" alt="Azulejo theme cover: cobalt blue with a tile pattern and a white title panel"></a><figcaption><b>azulejo</b> Cobalt blue with a tile border.</figcaption></figure>
+        <figure><a href="examples/bangkok-street-food-pages.html"><img src="shots/bangkok-street-food-cover.jpg" width="794" height="1120" loading="lazy" alt="Sticker theme cover: sunny yellow with a bold black title and a round sticker"></a><figcaption><b>sticker</b> Sunny yellow and thick outlines.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/phrasebook-md
+/plugin install phrasebook-md@phrasebook-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/phrasebook-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/phrasebook-md build trip.json</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Add Playwright only if you want PDF files.</p>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Five invented trips. The phrases are short and common, and each book says to verify with a native speaker.</p>
+      <ul class="examples">
+        <li><b>Lisbon weekend</b> <span>English to Portuguese</span> <a href="examples/lisbon-weekend-booklet.html">booklet</a> <a href="examples/lisbon-weekend-sheet.html">sheet</a> <a href="examples/lisbon-weekend-cards.html">cards</a></li>
+        <li><b>Tokyo, first trip</b> <span>English to Japanese</span> <a href="examples/tokyo-first-trip-booklet.html">booklet</a> <a href="examples/tokyo-first-trip-sheet.html">sheet</a> <a href="examples/tokyo-first-trip-cards.html">cards</a></li>
+        <li><b>Cairo market days</b> <span>English to Arabic, right to left</span> <a href="examples/cairo-market-days-booklet.html">booklet</a> <a href="examples/cairo-market-days-sheet.html">sheet</a> <a href="examples/cairo-market-days-cards.html">cards</a></li>
+        <li><b>Athens in spring</b> <span>English to Greek</span> <a href="examples/athens-in-spring-booklet.html">booklet</a> <a href="examples/athens-in-spring-sheet.html">sheet</a> <a href="examples/athens-in-spring-cards.html">cards</a></li>
+        <li><b>Bangkok street food</b> <span>English to Thai</span> <a href="examples/bangkok-street-food-booklet.html">booklet</a> <a href="examples/bangkok-street-food-sheet.html">sheet</a> <a href="examples/bangkok-street-food-cards.html">cards</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="brand-name">phrasebook-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/phrasebook-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

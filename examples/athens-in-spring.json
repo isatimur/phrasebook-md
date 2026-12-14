@@ -1,0 +1,61 @@
+{
+  "title": "Athens in spring",
+  "subtitle": "Ruins, coffee and long lunches",
+  "from": { "lang": "en", "name": "English" },
+  "to": { "lang": "el", "name": "Greek" },
+  "theme": "departures",
+  "sets": [
+    {
+      "name": "Greetings",
+      "kind": "greetings",
+      "phrases": [
+        { "say": "Hello", "text": "Γειά σου", "sound": "YAH soo" },
+        { "say": "Good morning", "text": "Καλημέρα", "sound": "ka-lee-MEH-ra" },
+        { "say": "Good evening", "text": "Καλησπέρα", "sound": "ka-lee-SPEH-ra" },
+        { "say": "Thank you", "text": "Ευχαριστώ", "sound": "ef-ha-ree-STOH" },
+        { "say": "Please", "text": "Παρακαλώ", "sound": "pa-ra-ka-LOH" },
+        { "say": "Yes", "text": "Ναι", "sound": "neh" },
+        { "say": "No", "text": "Όχι", "sound": "OH-hee" }
+      ]
+    },
+    {
+      "name": "Food and drink",
+      "kind": "food",
+      "phrases": [
+        { "say": "Water, please", "text": "Νερό, παρακαλώ", "sound": "ne-ROH, pa-ra-ka-LOH" },
+        { "say": "A coffee, please", "text": "Έναν καφέ, παρακαλώ", "sound": "E-nan ka-FEH" },
+        { "say": "Delicious", "text": "Νόστιμο", "sound": "NOS-tee-mo" },
+        { "say": "Cheers!", "text": "Γεια μας!", "sound": "YAH mas" }
+      ]
+    },
+    {
+      "name": "Directions",
+      "kind": "directions",
+      "phrases": [
+        { "say": "Where is the toilet?", "text": "Πού είναι η τουαλέτα;", "sound": "poo EE-neh ee too-a-LE-ta" },
+        { "say": "Where is the metro?", "text": "Πού είναι το μετρό;", "sound": "poo EE-neh to meh-TRO" },
+        { "say": "Left", "text": "Αριστερά", "sound": "a-ree-ste-RA" },
+        { "say": "Right", "text": "Δεξιά", "sound": "dek-see-A" },
+        { "say": "Straight ahead", "text": "Ευθεία", "sound": "ef-THEE-a" }
+      ]
+    },
+    {
+      "name": "Shopping",
+      "kind": "shopping",
+      "phrases": [
+        { "say": "How much is it?", "text": "Πόσο κάνει;", "sound": "PO-so KA-nee" },
+        { "say": "I would like this", "text": "Θα ήθελα αυτό", "sound": "tha EE-the-la af-TO" },
+        { "say": "Do you take cards?", "text": "Δέχεστε κάρτες;", "sound": "DE-hes-te KAR-tes" }
+      ]
+    },
+    {
+      "name": "Emergencies",
+      "kind": "emergencies",
+      "phrases": [
+        { "say": "Help!", "text": "Βοήθεια!", "sound": "vo-EE-thee-a" },
+        { "say": "I need a doctor", "text": "Χρειάζομαι γιατρό", "sound": "hree-A-zo-meh yat-RO" },
+        { "say": "Call the police", "text": "Καλέστε την αστυνομία", "sound": "ka-LE-ste teen a-stee-no-MEE-a" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Tokyo, first trip",
+  "subtitle": "Trains, noodles and polite bows",
+  "from": { "lang": "en", "name": "English" },
+  "to": { "lang": "ja", "name": "Japanese" },
+  "theme": "azulejo",
+  "sets": [
+    {
+      "name": "Greetings",
+      "kind": "greetings",
+      "phrases": [
+        { "say": "Hello", "text": "こんにちは", "sound": "kon-nee-chee-wah" },
+        { "say": "Good morning", "text": "おはようございます", "sound": "oh-hah-yoh go-zai-mahs" },
+        { "say": "Thank you", "text": "ありがとうございます", "sound": "ah-ree-gah-toh go-zai-mahs" },
+        { "say": "Excuse me, sorry", "text": "すみません", "sound": "soo-mee-mah-sen" },
+        { "say": "Yes", "text": "はい", "sound": "hai" },
+        { "say": "No", "text": "いいえ", "sound": "ee-eh" }
+      ]
+    },
+    {
+      "name": "Food and drink",
+      "kind": "food",
+      "phrases": [
+        { "say": "Water, please", "text": "お水をください", "sound": "oh-mee-zoo oh koo-dah-sai" },
+        { "say": "This one, please", "text": "これをください", "sound": "koh-reh oh koo-dah-sai" },
+        { "say": "Delicious", "text": "おいしい", "sound": "oh-ee-shee" },
+        { "say": "The bill, please", "text": "お会計をお願いします", "sound": "oh-kai-kay oh oh-neh-gai shee-mahs" }
+      ]
+    },
+    {
+      "name": "Directions",
+      "kind": "directions",
+      "phrases": [
+        { "say": "Where is the station?", "text": "駅はどこですか", "sound": "eh-kee wah doh-koh des kah" },
+        { "say": "Where is the toilet?", "text": "トイレはどこですか", "sound": "toy-reh wah doh-koh des kah" },
+        { "say": "Left", "text": "左", "sound": "hee-dah-ree" },
+        { "say": "Right", "text": "右", "sound": "mee-gee" },
+        { "say": "Straight ahead", "text": "まっすぐ", "sound": "mahs-soo-goo" }
+      ]
+    },
+    {
+      "name": "Shopping",
+      "kind": "shopping",
+      "phrases": [
+        { "say": "How much is it?", "text": "いくらですか", "sound": "ee-koo-rah des kah" },
+        { "say": "I will take this", "text": "これにします", "sound": "koh-reh nee shee-mahs" },
+        { "say": "Do you take cards?", "text": "カードは使えますか", "sound": "kah-doh wah tsoo-kah-eh-mahs kah" }
+      ]
+    },
+    {
+      "name": "Emergencies",
+      "kind": "emergencies",
+      "phrases": [
+        { "say": "Help!", "text": "助けて！", "sound": "tahs-keh-teh" },
+        { "say": "Call an ambulance", "text": "救急車を呼んでください", "sound": "kyoo-kyoo-shah oh yon-deh koo-dah-sai" },
+        { "say": "Call the police", "text": "警察を呼んでください", "sound": "kay-sah-tsoo oh yon-deh koo-dah-sai" }
+      ]
+    }
+  ]
+}

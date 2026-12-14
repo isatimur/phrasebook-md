@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bangkok street food</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=Instrument+Sans:wght@400;500;700&amp;family=Noto+Sans+Thai:wght@400;700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--sw:210mm;--sh:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d6cf;min-height:100vh;display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start;padding:36px 16px}
+.pg,.fc{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;background:var(--paper);color:var(--ink);font-family:var(--body);overflow-wrap:anywhere;line-height:1.3;font-size:calc(var(--k) * var(--scale, 1) * 8.6pt)}
+.pg{display:flex;flex-direction:column;padding:calc(var(--k)*9mm) calc(var(--k)*8mm) calc(var(--k)*6mm)}
+.pg-pages{box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 34px rgba(0,0,0,.2)}
+.ico{width:1.25em;height:1.25em;flex:none}
+.pg-head{flex:none;display:flex;align-items:center;gap:.8em;margin-bottom:.9em}
+.pg-head .ico{width:2.3em;height:2.3em;padding:.45em;border:.25mm solid currentColor;border-radius:50%;color:var(--accent)}
+.pg-kicker{display:block;font-size:.72em;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.pg-title{font-family:var(--display);font-size:1.95em;line-height:1.02;color:var(--ink)}
+.pg-body{flex:1 1 auto;min-height:0;overflow:hidden}
+.pg-foot{flex:none;display:flex;justify-content:space-between;gap:1em;padding-top:.8em;font-size:.78em;color:var(--muted)}
+.folio{font-family:var(--display);font-weight:700;color:var(--ink)}
+.ph{padding:.55em 0;border-bottom:.2mm solid var(--rule)}
+.ph:last-child{border-bottom:0}
+.ph-say{font-size:.86em;color:var(--muted)}
+.ph-text{font-family:var(--tx),"Noto Sans","Noto Sans JP","Noto Sans SC","Noto Sans KR","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans Thai","Noto Sans Devanagari",sans-serif;font-size:1.55em;line-height:1.2;font-weight:600;margin-top:.08em;color:var(--ink)}
+.ph-sound{font-size:.86em;font-style:italic;color:var(--accent)}
+.ph-note{font-size:.78em;color:var(--muted)}
+.toc{list-style:none}
+.toc li{display:flex;align-items:baseline;gap:.5em;padding:.5em 0;font-size:1.12em}
+.toc-dots{flex:1;border-bottom:.3mm dotted var(--muted);transform:translateY(-.25em)}
+.toc-n{font-family:var(--display);font-weight:700}
+.howto{margin-top:1.2em;padding:.8em 1em;border-left:.8mm solid var(--accent);background:var(--tint);font-size:.95em}
+.lines{height:100%;display:flex;flex-direction:column;justify-content:space-between;padding-bottom:1em}
+.lines i{display:block;border-bottom:.25mm solid var(--rule);height:1px;flex:1;max-height:9mm}
+.pg-cover,.pg-back{justify-content:space-between}
+.cv-top{flex:1 1 auto;min-height:0;overflow:hidden;position:relative;z-index:2;display:flex;flex-direction:column}
+.cv-langs{position:relative;z-index:3;display:flex;align-items:center;gap:.6em;font-size:1em}
+.cv-band{flex:none;position:relative;z-index:3}
+.bk-text{position:relative;z-index:3}
+.pg-back{text-align:center;align-items:center}
+.pg-back p{max-width:22em}
+.sheetbox{display:flex;flex-direction:column;gap:10px;align-items:center}
+.sheetbox figcaption,.preview figcaption{font:500 13px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.sheetbox figcaption span,.preview figcaption span{color:#5f6368;font-weight:400}
+.sheet{position:relative;width:var(--sw);height:calc(var(--sh) - .4mm);background:#fff;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 34px rgba(0,0,0,.2)}
+.sheet-book{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.sheet-book::before{content:"";position:absolute;z-index:5;left:50%;top:0;bottom:0;border-left:.25mm dashed rgba(60,60,60,.55)}
+.sheet-book::after{content:"";position:absolute;z-index:5;top:50%;left:0;right:0;border-top:.25mm dashed rgba(60,60,60,.7)}
+.sheet-book .pg{width:100%;height:100%}
+.sheet-cards{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr)}
+.sheet-cards .fc{width:100%;height:100%}
+.fc::after{content:"";position:absolute;inset:0;border:.25mm dashed rgba(60,60,60,.5);pointer-events:none;z-index:5}
+.blank{background:#fff}
+.fc{display:flex;flex-direction:column;padding:calc(var(--k)*5mm) calc(var(--k)*7mm);font-size:calc(var(--k) * var(--scale, 1) * 10pt)}
+.fc-top{flex:none;display:flex;align-items:center;gap:.5em;font-size:.68em;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.fc-body{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:.35em}
+.fc-say{font-family:var(--display);font-size:1.7em;line-height:1.15;font-weight:600}
+.fc-text{font-family:var(--tx),"Noto Sans","Noto Sans JP","Noto Sans SC","Noto Sans KR","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans Thai","Noto Sans Devanagari",sans-serif;font-size:2.3em;line-height:1.15;font-weight:600}
+.fc-sound{font-size:1em;font-style:italic;color:var(--accent)}
+.fc-note{font-size:.78em;color:var(--muted)}
+.fc-side{flex:none;font-size:.62em;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:center}
+.pg-sheet{--k:1;width:100%;height:100%;padding:calc(var(--k)*11mm) calc(var(--k)*11mm) calc(var(--k)*9mm);font-size:calc(var(--scale, 1) * 8.6pt)}
+.sh-head{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:1em;padding-bottom:.9em;margin-bottom:1em;border-bottom:.5mm solid var(--ink)}
+.sh-eyebrow{font-size:.78em;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.sh-title{font-family:var(--display);font-size:2.6em;line-height:1}
+.sh-langs{font-size:1em;color:var(--muted);text-align:end}
+.sh-body{flex:1 1 auto;min-height:0;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:1.2em 2.2em;align-content:start;align-items:start}
+.sh-set-name{display:flex;align-items:center;gap:.5em;font-family:var(--display);font-size:1.3em;color:var(--accent);padding-bottom:.25em;border-bottom:.3mm solid var(--accent);margin-bottom:.1em}
+.pg-sheet .ph{display:grid;grid-template-columns:42% 1fr;column-gap:.8em;align-items:baseline;padding:.4em 0}
+.pg-sheet .ph-say{grid-column:1;grid-row:1 / span 2}
+.pg-sheet .ph-text{grid-column:2;font-size:1.3em;margin:0}
+.pg-sheet .ph-sound,.pg-sheet .ph-note{grid-column:2}
+.sh-foot{flex:none;display:flex;justify-content:space-between;gap:1em;padding-top:.8em;margin-top:.8em;border-top:.3mm solid var(--rule);font-size:.8em;color:var(--muted)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview-row{display:flex;gap:14px}
+.sheetbox-print{display:contents}
+@media print{
+  html,body{width:auto;height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .sheetbox{display:block;break-after:page}
+  .sheetbox:last-child{break-after:auto}
+  .sheetbox figcaption{display:none}
+  .sheet,.pg-pages{box-shadow:none}
+  body.is-pages{display:block}
+  .pg-pages{break-after:page}
+  .pg-pages:last-child{break-after:auto}
+}
+
+.theme-sticker{--paper:#ffd23f;--ink:#16120a;--accent:#c2300f;--muted:#4a4126;--rule:rgba(22,18,10,.2);--tint:#fff0b5;--display:"Bricolage Grotesque","Noto Sans",system-ui,sans-serif;--body:"Instrument Sans","Noto Sans",system-ui,sans-serif;--tx:"Bricolage Grotesque"}
+.theme-sticker .pg-title{font-weight:800;letter-spacing:-.02em}
+.theme-sticker .pg-head .ico{background:#fff;border:.5mm solid #16120a;color:#16120a;box-shadow:.7mm .7mm 0 #16120a}
+.theme-sticker .pg-kicker{color:#16120a}
+.theme-sticker .pg-body{padding:0 .9mm .9mm 0}
+.theme-sticker .ph{background:#fff;border:.5mm solid #16120a;border-radius:2.2mm;padding:.5em .8em;margin-bottom:.55em;box-shadow:.8mm .8mm 0 #16120a}
+.theme-sticker .ph:last-child{border-bottom:.5mm solid #16120a}
+.theme-sticker .ph-text{font-weight:800}
+.theme-sticker .ph-sound{font-weight:700;font-style:normal}
+.theme-sticker .pg-foot{color:#16120a}
+.theme-sticker .toc li{border-bottom:.3mm solid #16120a}
+.theme-sticker .toc-dots{display:none}
+.theme-sticker .toc-n{margin-inline-start:auto;background:#16120a;color:#ffd23f;padding:0 .5em;border-radius:1mm}
+.theme-sticker .howto{background:#fff;border:.5mm solid #16120a;border-radius:2mm;box-shadow:.8mm .8mm 0 #16120a}
+.theme-sticker.pg-cover{padding:calc(var(--k)*11mm) calc(var(--k)*9mm) calc(var(--k)*9mm);background-image:radial-gradient(rgba(22,18,10,.1) .35mm,transparent .4mm);background-size:3mm 3mm}
+.theme-sticker .cv-eyebrow{order:0;display:inline-block;align-self:flex-start;background:#16120a;color:#ffd23f;font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.78em;padding:.4em .8em;border-radius:5em;margin-bottom:1.1em}
+.theme-sticker .cv-title{order:1;font-size:3.9em;font-weight:800;line-height:.92;letter-spacing:-.035em}
+.theme-sticker .cv-sub{order:2;margin-top:.9em;font-size:1.15em;font-weight:500}
+.theme-sticker .cv-art{position:absolute;right:calc(var(--k)*7mm);bottom:calc(var(--k)*30mm);width:calc(var(--k)*34mm);color:#16120a;background:#fff;border-radius:50%;padding:calc(var(--k)*3mm);border:.6mm solid #16120a;box-shadow:1.1mm 1.1mm 0 #16120a;transform:rotate(10deg);z-index:3}
+.theme-sticker .cv-stamp{display:block;width:100%;color:#ff5a36}
+.theme-sticker .cv-langs{align-self:flex-start;background:#fff;border:.6mm solid #16120a;border-radius:3mm;padding:.5em 1em;font-weight:800;font-size:1.1em;box-shadow:1mm 1mm 0 #16120a;margin-bottom:calc(var(--k)*8mm)}
+.theme-sticker .cv-langs i{font-style:normal;color:#ff5a36}
+.theme-sticker .cv-band{height:0}
+.theme-sticker.pg-back{justify-content:flex-start;padding-top:calc(var(--k)*22mm);gap:calc(var(--k)*9mm)}
+.theme-sticker .bk-text{background:#fff;border:.6mm solid #16120a;border-radius:3mm;padding:1.1em 1.2em;box-shadow:1mm 1mm 0 #16120a}
+.theme-sticker .bk-title{font-family:var(--display);font-weight:800;font-size:1.6em;line-height:1.05}
+.theme-sticker .bk-note{margin-top:.7em}
+.theme-sticker .bk-foot{margin-top:1em;font-weight:700}
+.theme-sticker .bk-made{margin-top:auto;font-size:.8em;letter-spacing:.2em;text-transform:uppercase}
+.theme-sticker.pg-back .cv-art{position:static;width:calc(var(--k)*24mm)}
+.theme-sticker .sh-head{border-bottom-width:.8mm}
+.theme-sticker .sh-title{font-weight:800}
+.theme-sticker .sh-set-name{color:#16120a;border-bottom-color:#16120a;font-weight:800}
+.theme-sticker.pg-sheet .ph{box-shadow:none;border-width:.35mm;padding:.3em .6em;margin-bottom:.35em}
+.theme-sticker.fc{padding:calc(var(--k)*5mm) calc(var(--k)*6mm)}
+.theme-sticker .fc-say,.theme-sticker .fc-text{font-weight:800}
+.theme-sticker.fc-back{background:#fff}
+.theme-sticker .fc-top{color:#16120a}
+
+</style>
+</head>
+<body>
+<figure class="sheetbox"><div class="sheet sheet-book"><section class="pg pg-back theme-sticker" style="--w:105mm;--h:148.5mm;--k:1.0000">
+<div class="cv-art" aria-hidden="true"><svg class="cv-stamp" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="50" r="39" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/><g transform="translate(50 50) rotate(-18) scale(2.5) translate(-12 -12)"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" transform="rotate(45 12 12)" fill="currentColor"/></g></svg></div>
+<div class="bk-text"><p class="bk-title">Safe travels.</p><p class="bk-note">Phrases come from the traveller’s own list. Verify with a native speaker.</p></div>
+<p class="bk-made">Made with phrasebook-md</p>
+</section><section class="pg pg-cover theme-sticker" style="--w:105mm;--h:148.5mm;--k:1.0000">
+<div class="cv-art" aria-hidden="true"><svg class="cv-stamp" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="50" cy="50" r="39" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/><g transform="translate(50 50) rotate(-18) scale(2.5) translate(-12 -12)"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" transform="rotate(45 12 12)" fill="currentColor"/></g></svg></div>
+<div class="cv-top" data-fitbox><p class="cv-eyebrow">Pocket phrasebook</p><h1 class="cv-title" dir="auto">Bangkok street food</h1><p class="cv-sub" dir="auto">Night markets and noodle carts</p></div>
+<p class="cv-langs"><span>English</span><i aria-hidden="true">→</i><span>Thai</span></p>
+<div class="cv-band" aria-hidden="true"></div>
+</section><section class="pg pg-set theme-sticker" style="--w:105mm;--h:148.5mm;--k:1.0000">
+<div class="pg-head"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg><div><span class="pg-kicker">Set 4</span><h2 class="pg-title" dir="auto">Shopping</h2></div></div>
+<div class="pg-body" data-fitbox><div class="ph"><p class="ph-say" lang="en" dir="auto">How much?</p><p class="ph-text" lang="th" dir="auto">เท่าไหร่</p><p class="ph-sound" dir="auto">thao rai</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Too expensive</p><p class="ph-text" lang="th" dir="auto">แพงไป</p><p class="ph-sound" dir="auto">phaeng pai</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">A little cheaper?</p><p class="ph-text" lang="th" dir="auto">ลดหน่อยได้ไหม</p><p class="ph-sound" dir="auto">lot noi dai mai</p></div></div>
+<footer class="pg-foot"><span class="folio">6</span><span class="pg-run" dir="auto">Bangkok street food</span></footer>
+</section><section class="pg pg-set theme-sticker" style="--w:105mm;--h:148.5mm;--k:1.0000">
+<div class="pg-head"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg><div><span class="pg-kicker">Set 1</span><h2 class="pg-title" dir="auto">Greetings</h2></div></div>
+<div class="pg-body" data-fitbox><div class="ph"><p class="ph-say" lang="en" dir="auto">Hello</p><p class="ph-text" lang="th" dir="auto">สวัสดี</p><p class="ph-sound" dir="auto">sa-wat-dee</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Thank you</p><p class="ph-text" lang="th" dir="auto">ขอบคุณ</p><p class="ph-sound" dir="auto">khop khun</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Sorry, excuse me</p><p class="ph-text" lang="th" dir="auto">ขอโทษ</p><p class="ph-sound" dir="auto">kho-thot</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Goodbye</p><p class="ph-text" lang="th" dir="auto">ลาก่อน</p><p class="ph-sound" dir="auto">la kon</p></div></div>
+<footer class="pg-foot"><span class="folio">3</span><span class="pg-run" dir="auto">Bangkok street food</span></footer>
+</section></div><figcaption>Sheet 1 <span>· front. Print duplex, flip on the long edge.</span></figcaption></figure>
+<figure class="sheetbox"><div class="sheet sheet-book"><section class="pg pg-contents theme-sticker" style="--w:105mm;--h:148.5mm;--k:1.0000">
+<div class="pg-head"><div><span class="pg-kicker">English → Thai</span><h2 class="pg-title">Inside</h2></div></div>
+<div class="pg-body" data-fitbox><ol class="toc"><li><span class="toc-name" dir="auto">Greetings</span><span class="toc-dots"></span><span class="toc-n">3</span></li><li><span class="toc-name" dir="auto">Food and drink</span><span class="toc-dots"></span><span class="toc-n">4</span></li><li><span class="toc-name" dir="auto">Directions</span><span class="toc-dots"></span><span class="toc-n">5</span></li><li><span class="toc-name" dir="auto">Shopping</span><span class="toc-dots"></span><span class="toc-n">6</span></li><li><span class="toc-name" dir="auto">Emergencies</span><span class="toc-dots"></span><span class="toc-n">7</span></li></ol><p class="howto">Point to the big line to show it. Read the italic line to say it.</p></div>
+<footer class="pg-foot"><span class="folio">2</span><span class="pg-run" dir="auto">Bangkok street food</span></footer>
+</section><section class="pg pg-set theme-sticker" style="--w:105mm;--h:148.5mm;--k:1.0000">
+<div class="pg-head"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg><div><span class="pg-kicker">Set 5</span><h2 class="pg-title" dir="auto">Emergencies</h2></div></div>
+<div class="pg-body" data-fitbox><div class="ph"><p class="ph-say" lang="en" dir="auto">Help!</p><p class="ph-text" lang="th" dir="auto">ช่วยด้วย</p><p class="ph-sound" dir="auto">chuai duai</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Call the police</p><p class="ph-text" lang="th" dir="auto">เรียกตำรวจ</p><p class="ph-sound" dir="auto">riak tam-ruat</p></div></div>
+<footer class="pg-foot"><span class="folio">7</span><span class="pg-run" dir="auto">Bangkok street food</span></footer>
+</section><section class="pg pg-set theme-sticker" style="--w:105mm;--h:148.5mm;--k:1.0000">
+<div class="pg-head"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v7M4.5 3v4.5a2.5 2.5 0 0 0 5 0V3M7 10v11M17 21V3c-2.5 1.2-3.5 4-3.5 7.5H17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg><div><span class="pg-kicker">Set 2</span><h2 class="pg-title" dir="auto">Food and drink</h2></div></div>
+<div class="pg-body" data-fitbox><div class="ph"><p class="ph-say" lang="en" dir="auto">Water</p><p class="ph-text" lang="th" dir="auto">น้ำ</p><p class="ph-sound" dir="auto">nam</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Rice</p><p class="ph-text" lang="th" dir="auto">ข้าว</p><p class="ph-sound" dir="auto">khao</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Delicious</p><p class="ph-text" lang="th" dir="auto">อร่อย</p><p class="ph-sound" dir="auto">a-roi</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Not spicy</p><p class="ph-text" lang="th" dir="auto">ไม่เผ็ด</p><p class="ph-sound" dir="auto">mai phet</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">No ice</p><p class="ph-text" lang="th" dir="auto">ไม่ใส่น้ำแข็ง</p><p class="ph-sound" dir="auto">mai sai nam khaeng</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">The bill, please</p><p class="ph-text" lang="th" dir="auto">เช็คบิลหน่อย</p><p class="ph-sound" dir="auto">chek bin noi</p></div></div>
+<footer class="pg-foot"><span class="folio">4</span><span class="pg-run" dir="auto">Bangkok street food</span></footer>
+</section><section class="pg pg-set theme-sticker" style="--w:105mm;--h:148.5mm;--k:1.0000">
+<div class="pg-head"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l6 17-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg><div><span class="pg-kicker">Set 3</span><h2 class="pg-title" dir="auto">Directions</h2></div></div>
+<div class="pg-body" data-fitbox><div class="ph"><p class="ph-say" lang="en" dir="auto">Where is the toilet?</p><p class="ph-text" lang="th" dir="auto">ห้องน้ำอยู่ที่ไหน</p><p class="ph-sound" dir="auto">hong nam yu thi nai</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Left</p><p class="ph-text" lang="th" dir="auto">ซ้าย</p><p class="ph-sound" dir="auto">sai</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Right</p><p class="ph-text" lang="th" dir="auto">ขวา</p><p class="ph-sound" dir="auto">khwa</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Straight ahead</p><p class="ph-text" lang="th" dir="auto">ตรงไป</p><p class="ph-sound" dir="auto">trong pai</p></div><div class="ph"><p class="ph-say" lang="en" dir="auto">Stop here</p><p class="ph-text" lang="th" dir="auto">จอดที่นี่</p><p class="ph-sound" dir="auto">chot thi ni</p></div></div>
+<footer class="pg-foot"><span class="folio">5</span><span class="pg-run" dir="auto">Bangkok street food</span></footer>
+</section></div><figcaption>Sheet 1 <span>· back. Print duplex, flip on the long edge.</span></figcaption></figure>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('[data-fitbox]').forEach(function(b){var c=b.closest('.pg,.fc');var s=1;c.style.setProperty('--scale','1');while((b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1)&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(s<min)min=s;if(b.scrollHeight>b.clientHeight+1||b.scrollWidth>b.clientWidth+1)bad++;});document.documentElement.setAttribute('data-min-scale',String(min));document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

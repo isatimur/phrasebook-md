@@ -1,0 +1,58 @@
+{
+  "title": "Cairo market days",
+  "subtitle": "Tea, bread and bargains",
+  "from": { "lang": "en", "name": "English" },
+  "to": { "lang": "ar", "name": "Arabic" },
+  "theme": "fieldnotes",
+  "sets": [
+    {
+      "name": "Greetings",
+      "kind": "greetings",
+      "phrases": [
+        { "say": "Hello", "text": "مرحبا", "sound": "mar-ha-ba" },
+        { "say": "Peace be upon you", "text": "السلام عليكم", "sound": "as-sa-lamu a-lay-kum" },
+        { "say": "Good morning", "text": "صباح الخير", "sound": "sa-bah al-khayr" },
+        { "say": "Thank you", "text": "شكرا", "sound": "shuk-ran" },
+        { "say": "Please", "text": "من فضلك", "sound": "min fad-lak" },
+        { "say": "Goodbye", "text": "مع السلامة", "sound": "ma-a as-sa-la-ma" }
+      ]
+    },
+    {
+      "name": "Food and drink",
+      "kind": "food",
+      "phrases": [
+        { "say": "Water", "text": "ماء", "sound": "maa" },
+        { "say": "Tea", "text": "شاي", "sound": "shay" },
+        { "say": "Bread", "text": "خبز", "sound": "khubz" },
+        { "say": "The bill, please", "text": "الحساب من فضلك", "sound": "al-hi-sab min fad-lak" }
+      ]
+    },
+    {
+      "name": "Directions",
+      "kind": "directions",
+      "phrases": [
+        { "say": "Where is the toilet?", "text": "أين الحمام؟", "sound": "ay-na al-ham-mam" },
+        { "say": "Where is the station?", "text": "أين المحطة؟", "sound": "ay-na al-ma-hat-ta" },
+        { "say": "Left", "text": "يسار", "sound": "ya-sar" },
+        { "say": "Right", "text": "يمين", "sound": "ya-meen" }
+      ]
+    },
+    {
+      "name": "Shopping",
+      "kind": "shopping",
+      "phrases": [
+        { "say": "How much is this?", "text": "بكم هذا؟", "sound": "bi-kam ha-dha" },
+        { "say": "I would like this", "text": "أريد هذا", "sound": "u-reed ha-dha" }
+      ]
+    },
+    {
+      "name": "Emergencies",
+      "kind": "emergencies",
+      "phrases": [
+        { "say": "Help!", "text": "النجدة!", "sound": "an-naj-da" },
+        { "say": "I need a doctor", "text": "أحتاج إلى طبيب", "sound": "ah-ta-ju ee-la ta-beeb" },
+        { "say": "Call the police", "text": "اتصل بالشرطة", "sound": "it-ta-sil bish-shur-ta" }
+      ]
+    }
+  ]
+}

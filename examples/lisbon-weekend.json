@@ -1,0 +1,63 @@
+{
+  "title": "Lisbon weekend",
+  "subtitle": "Three days, one small bag",
+  "from": { "lang": "en", "name": "English" },
+  "to": { "lang": "pt-PT", "name": "Portuguese" },
+  "theme": "airmail",
+  "footer": "Fictional trip. Phrases to verify with a native speaker.",
+  "sets": [
+    {
+      "name": "Greetings",
+      "kind": "greetings",
+      "phrases": [
+        { "say": "Hello", "text": "Olá", "sound": "oh-LAH" },
+        { "say": "Good morning", "text": "Bom dia", "sound": "bohm DEE-ah" },
+        { "say": "Good afternoon", "text": "Boa tarde", "sound": "BOH-ah TARD" },
+        { "say": "Please", "text": "Por favor", "sound": "poor fah-VOHR" },
+        { "say": "Thank you", "text": "Obrigado", "sound": "oh-bree-GAH-doo", "note": "Women say obrigada." },
+        { "say": "Excuse me", "text": "Com licença", "sound": "kohm lee-SEN-sah" }
+      ]
+    },
+    {
+      "name": "Food and drink",
+      "kind": "food",
+      "phrases": [
+        { "say": "A table for two, please", "text": "Uma mesa para dois, por favor" },
+        { "say": "Water, please", "text": "Água, por favor" },
+        { "say": "A coffee, please", "text": "Um café, por favor" },
+        { "say": "The bill, please", "text": "A conta, por favor" },
+        { "say": "Delicious", "text": "Delicioso" }
+      ]
+    },
+    {
+      "name": "Directions",
+      "kind": "directions",
+      "phrases": [
+        { "say": "Where is the station?", "text": "Onde fica a estação?" },
+        { "say": "Where is the toilet?", "text": "Onde é a casa de banho?" },
+        { "say": "Left", "text": "Esquerda" },
+        { "say": "Right", "text": "Direita" },
+        { "say": "Straight ahead", "text": "Em frente" }
+      ]
+    },
+    {
+      "name": "Shopping",
+      "kind": "shopping",
+      "phrases": [
+        { "say": "How much is it?", "text": "Quanto custa?" },
+        { "say": "Do you take cards?", "text": "Aceitam cartões?" },
+        { "say": "I am just looking", "text": "Estou só a ver" },
+        { "say": "Too expensive", "text": "Muito caro" }
+      ]
+    },
+    {
+      "name": "Emergencies",
+      "kind": "emergencies",
+      "phrases": [
+        { "say": "Help!", "text": "Socorro!" },
+        { "say": "I need a doctor", "text": "Preciso de um médico" },
+        { "say": "Call the police", "text": "Chame a polícia" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Phrasebook",
+      "description": "Give your agent a trip and the phrases you need, get a pocket phrasebook.",
+      "skills": ["phrasebook-md"]
+    }
+  ]
+}

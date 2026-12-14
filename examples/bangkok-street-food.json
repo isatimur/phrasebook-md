@@ -1,0 +1,59 @@
+{
+  "title": "Bangkok street food",
+  "subtitle": "Night markets and noodle carts",
+  "from": { "lang": "en", "name": "English" },
+  "to": { "lang": "th", "name": "Thai" },
+  "theme": "sticker",
+  "sets": [
+    {
+      "name": "Greetings",
+      "kind": "greetings",
+      "phrases": [
+        { "say": "Hello", "text": "สวัสดี", "sound": "sa-wat-dee" },
+        { "say": "Thank you", "text": "ขอบคุณ", "sound": "khop khun" },
+        { "say": "Sorry, excuse me", "text": "ขอโทษ", "sound": "kho-thot" },
+        { "say": "Goodbye", "text": "ลาก่อน", "sound": "la kon" }
+      ]
+    },
+    {
+      "name": "Food and drink",
+      "kind": "food",
+      "phrases": [
+        { "say": "Water", "text": "น้ำ", "sound": "nam" },
+        { "say": "Rice", "text": "ข้าว", "sound": "khao" },
+        { "say": "Delicious", "text": "อร่อย", "sound": "a-roi" },
+        { "say": "Not spicy", "text": "ไม่เผ็ด", "sound": "mai phet" },
+        { "say": "No ice", "text": "ไม่ใส่น้ำแข็ง", "sound": "mai sai nam khaeng" },
+        { "say": "The bill, please", "text": "เช็คบิลหน่อย", "sound": "chek bin noi" }
+      ]
+    },
+    {
+      "name": "Directions",
+      "kind": "directions",
+      "phrases": [
+        { "say": "Where is the toilet?", "text": "ห้องน้ำอยู่ที่ไหน", "sound": "hong nam yu thi nai" },
+        { "say": "Left", "text": "ซ้าย", "sound": "sai" },
+        { "say": "Right", "text": "ขวา", "sound": "khwa" },
+        { "say": "Straight ahead", "text": "ตรงไป", "sound": "trong pai" },
+        { "say": "Stop here", "text": "จอดที่นี่", "sound": "chot thi ni" }
+      ]
+    },
+    {
+      "name": "Shopping",
+      "kind": "shopping",
+      "phrases": [
+        { "say": "How much?", "text": "เท่าไหร่", "sound": "thao rai" },
+        { "say": "Too expensive", "text": "แพงไป", "sound": "phaeng pai" },
+        { "say": "A little cheaper?", "text": "ลดหน่อยได้ไหม", "sound": "lot noi dai mai" }
+      ]
+    },
+    {
+      "name": "Emergencies",
+      "kind": "emergencies",
+      "phrases": [
+        { "say": "Help!", "text": "ช่วยด้วย", "sound": "chuai duai" },
+        { "say": "Call the police", "text": "เรียกตำรวจ", "sound": "riak tam-ruat" }
+      ]
+    }
+  ]
+}

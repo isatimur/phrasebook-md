@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "phrasebook-md",
+  "displayName": "Phrasebook",
+  "version": "0.1.0",
+  "description": "Give your agent a trip and the phrases you need, get a pocket phrasebook. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/phrasebook-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/phrasebook-md/",
+  "repository": "https://github.com/isatimur/phrasebook-md",
+  "license": "MIT",
+  "keywords": ["print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}
