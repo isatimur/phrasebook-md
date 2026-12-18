@@ -114,3 +114,11 @@ Tell the user the output paths, the theme, the paper, the number of printed page
 - **Fonts look plain offline.** Themes load Google Fonts, with Noto for each script. Without a network the browser uses local fonts. `--no-webfonts` skips the font link on purpose.
 - **The booklet pages come out in the wrong order.** The printer flipped the wrong edge. Choose "flip on long edge".
 - **Arabic or Hebrew looks left aligned.** Each phrase sets its own direction. Check that the `text` holds real Arabic or Hebrew letters.
+
+## Related skills
+
+When the job grows past phrasebook-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/phrasebook-md.
+
+- `itinerary-md`, when the trip needs an itinerary: `/plugin install itinerary-md@artifacts`
+- `flashcard-md`, when the phrases need study cards: `/plugin install flashcard-md@artifacts`
+- `map-md`, when the trip needs a map: `/plugin install map-md@artifacts`
